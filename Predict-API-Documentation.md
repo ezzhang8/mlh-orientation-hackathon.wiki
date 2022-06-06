@@ -4,10 +4,7 @@ This interface takes in 1 input(s) and returns 1 output(s).
 Example request body:
 ```
 {
-
     "data": [ "data:image/png;base64,SGVsbG8sIFdvcmxkIQ=="]
- ]
-
 }
 ```
 
